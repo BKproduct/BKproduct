@@ -19,7 +19,6 @@ Most of it runs in private repos for clients and for my own operating system.
 | [claude-code-skills](https://github.com/BKproduct/claude-code-skills) | Token-efficiency pack for coding agents |
 | [interview-content-pipeline](https://github.com/BKproduct/interview-content-pipeline) | Visual map of an interview-to-content pipeline |
 | [ai-automation-studio](https://github.com/BKproduct/ai-automation-studio) | Studio landing site |
-| [bk-demos](https://github.com/BKproduct/bk-demos) | Demos and presentations |
 
 Stack: Python · Go · Swift · TypeScript · Cloudflare · agent tooling.
 Contact: [ai-automation.studio](https://ai-automation.studio)
